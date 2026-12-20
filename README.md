@@ -1,6 +1,6 @@
 # Jarbird
 
-We build an OpenRouter-compatible router for Chat Completions. Our examples let you check a client compare costs without an API key.
+We build an OpenRouter-compatible router for Chat Completions. Our examples let you check a client and compare costs without an API key.
 
 ## What happens when a prompt cache goes cold?
 
